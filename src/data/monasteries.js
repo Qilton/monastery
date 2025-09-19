@@ -1,0 +1,102 @@
+
+const monasteries= [
+                {
+                    id: 1,
+                    name: "Rumtek Monastery",
+                    img:"https://www.elginhotels.com/wp-content/uploads/2020/03/rumtek-monastery-01.jpg.webp",
+                    tibetan_name: "རུམ་ཐེག་དགོན་པ།",
+                    also_known_as: "Dharma Chakra Centre",
+                    established: "1734 (rebuilt 1962)",
+                    sect: "Karma Kagyu",
+                    district: "East Sikkim",
+                    location: "24 km from Gangtok",
+                    significance: "Largest monastery in Sikkim, seat of the Karmapa Lama",
+                    description: "The most important and largest monastery in Sikkim, serving as the main seat of the Karma Kagyu lineage in exile. Houses sacred relics from Tibet.",
+                    features: ["Golden stupa with 16th Karmapa relics", "Karma Shri Nalanda Institute", "Traditional architecture", "Sacred artifacts"],
+                    festivals: ["Losar", "Sacred dances"],
+                    virtual_tour_available: true
+                },
+                {
+                    id: 2,
+                    name: "Pemayangtse Monastery",
+                    img:"https://media1.thrillophilia.com/filestore/y7ytigsougrjgkhjobnfw12y3vdv_attre1.jpeg?w=1440&dpr=2",
+                    tibetan_name: "པདྦ་ཡངས་རྩེ་དགོན་པ།",
+                    also_known_as: "Perfect Sublime Lotus",
+                    established: "1650-1651",
+                    sect: "Nyingma",
+                    district: "West Sikkim",
+                    location: "Near Pelling, 2km walk",
+                    significance: "Second oldest monastery, controls all Nyingma monasteries in Sikkim",
+                    description: "One of the oldest and most important monasteries in Sikkim, meaning 'Perfect Sublime Lotus'. Only pure lineage monks can join.",
+                    features: ["Sangdokpalri wooden masterpiece", "Ancient manuscripts", "Mountain views", "Traditional Tibetan art"],
+                    festivals: ["Guru Drakmar Chham (February-March)"],
+                    virtual_tour_available: true
+                },
+                {
+                    id: 3,
+                    name: "Tashiding Monastery",
+                    img:"https://captureatrip-cms-storage.s3.ap-south-1.amazonaws.com/The_Rich_History_of_Tashiding_Monastery_4722454254.webp",
+                    tibetan_name: "བཀྲ་ཤིས་སྡིང་དགོན་པ།",
+                    also_known_as: "Devoted Central Glory",
+                    established: "1651",
+                    sect: "Nyingma",
+                    district: "West Sikkim",
+                    location: "Between Rathong and Rangit rivers",
+                    significance: "Most sacred monastery in Sikkim, blessed by Guru Padmasambhava",
+                    description: "Considered the holiest of all monasteries in Sikkim, situated on a sacred hill blessed by Guru Padmasambhava in 8th century.",
+                    features: ["Sacred vase of Guru Padmasambhava", "Prayer flags", "Holy water source", "Chorten stupa"],
+                    festivals: ["Bum Chu (14th-15th day of 1st Tibetan month)"],
+                    virtual_tour_available: true
+                },
+                {
+                    id: 4,
+                    name: "Enchey Monastery",
+                    img:"https://live.staticflickr.com/274/19521582466_5c6f64cc23_h.jpg",
+                    tibetan_name: "ལྷུན་གྲུབ་དགོན་པ།",
+                    also_known_as: "Temple of the Solitary Hermit",
+                    established: "1840",
+                    sect: "Nyingma",
+                    district: "East Sikkim",
+                    location: "Near Gangtok",
+                    significance: "Built on site blessed by tantric master with levitation powers",
+                    description: "Built on a site blessed by Lama Drupthob Karpo, known for his mystical powers including levitation. Dedicated to Guru Padmasambhava.",
+                    features: ["Intricate murals", "Annual Cham dance", "Hilltop location", "Traditional architecture"],
+                    festivals: ["Cham Dance Festival"],
+                    virtual_tour_available: true
+                },
+                {
+                    id: 5,
+                    name: "Dubdi Monastery",
+                    img:"https://cdn.s3waas.gov.in/s3c9e1074f5b3f9fc8ea15d152add07294/uploads/bfi_thumb/2018051415-olwc5zg96c6kpee87qm2sdnzvlo94fxkglz82nv156.jpg",
+                    tibetan_name: "སྒྲུབ་སྡེ་དགོན་པ།",
+                    also_known_as: "The Hermit's Cell",
+                    established: "1647",
+                    sect: "Nyingma",
+                    district: "West Sikkim",
+                    location: "Near Yuksom, hilltop",
+                    significance: "Oldest monastery in Sikkim, established by first Chogyal",
+                    description: "The oldest monastery in Sikkim, built by the first ruler Chogyal Phuntshog Namgyal in veneration of Lhatsun Chenpo.",
+                    features: ["Rare manuscripts", "Historical significance", "Alpine forest setting", "Stone architecture"],
+                    festivals: ["Traditional Buddhist ceremonies"],
+                    virtual_tour_available: true
+                },
+                {
+                    id: 6,
+                    name: "Phodong Monastery",
+                    img:"https://d3sftlgbtusmnv.cloudfront.net/blog/wp-content/uploads/2024/08/Phodong-Monastery-in-North-Sikkim-840x425.jpg",
+                    tibetan_name: "ཕོ་དོང་དགོན་པ།",
+                    also_known_as: "Phodang Gompa",
+                    established: "18th century",
+                    sect: "Kagyu",
+                    district: "North Sikkim",
+                    location: "Near Gangtok",
+                    significance: "One of six most important Buddhist monasteries in Sikkim",
+                    description: "Important Kagyu monastery known for its striking architecture and spiritual significance as a major pilgrimage site.",
+                    features: ["Vibrant exterior colors", "Beautiful paintings and frescoes", "Mountain backdrop", "Important scriptures"],
+                    festivals: ["Buddhist festivals and rituals"],
+                    virtual_tour_available: true
+                }
+            ]
+        
+
+export default monasteries;
